@@ -24,13 +24,15 @@ CREATE TABLE patients (
 );
 
 -- VISITS TABLE
+DROP TABLE [IF EXISTS] visits;
+
 
 CREATE TABLE visits (
     id INT AUTO_INCREMENT PRIMARY KEY,
     patient_id INT,
     weight DECIMAL(5, 2),
     blood_pressure VARCHAR(20),
-    status VARCHAR(100),
+    status ENUM('positve','negative'),
     notes TEXT,
     doctor_id INT NULL,
     nurse_id INT NULL,
