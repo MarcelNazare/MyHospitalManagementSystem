@@ -16,7 +16,7 @@
                 <label>Password</label>
                 <input type="password" name="password" required>
                 <button type="submit">Login</button>
-                <p class="error"><?php echo $error; ?></p>
+             
             </form>
             </div>
         <!-- Registration Form -->
